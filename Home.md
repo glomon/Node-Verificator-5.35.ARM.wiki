@@ -2,4 +2,4 @@
 
 This repository contains Node-Verificator's source code written in C++.
 
-Please see technical details about Node-Verificator's istall in the Build and Install section.
+Please see technical details about Node-Verificator's install in the Build and Install section.
