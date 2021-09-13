@@ -1,5 +1,6 @@
 Instead of original Metahash Verifier build
-git clone https://github.com/metahashorg/Node-Verificator.git
+
+    git clone https://github.com/metahashorg/Node-Verificator.git
 
 use 
 
