@@ -5,7 +5,7 @@ Instead of original Metahash Verifier build
 use 
 
      git clone https://github.com/glomon/Node-Verificator-5.35.ARM.git
-     cd Node-Verificator
+     cd Node-Verificator-5.35.ARM
      mkdir build
      cd build
      cmake ..
